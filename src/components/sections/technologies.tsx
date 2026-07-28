@@ -17,7 +17,7 @@ export function Technologies() {
           {technologies.items.map((tech) => (
             <div
               key={tech.name}
-              className="rounded-xl border border-border p-5 transition-colors hover:border-foreground/20"
+              className="rounded-xl border border-border bg-background p-5 transition hover:border-foreground/20 hover:shadow-[0_1px_2px_rgba(0,0,0,0.04),0_10px_24px_-12px_rgba(0,0,0,0.1)]"
             >
               <div className="font-heading text-base font-semibold tracking-tight">
                 {tech.name}

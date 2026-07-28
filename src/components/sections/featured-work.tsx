@@ -17,7 +17,7 @@ export function FeaturedWork() {
           {featuredWork.projects.map((project) => (
             <article
               key={project.name}
-              className="flex flex-col rounded-xl border border-border p-8 transition-colors hover:border-foreground/20"
+              className="flex flex-col rounded-xl border border-border bg-background p-8 transition hover:-translate-y-0.5 hover:border-foreground/20 hover:shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_28px_-12px_rgba(0,0,0,0.12)]"
             >
               <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
                 <h3 className="font-heading text-lg font-semibold tracking-tight">

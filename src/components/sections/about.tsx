@@ -4,7 +4,7 @@ import { about } from "@/lib/content";
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-16 border-b border-border/60">
+    <section id="about" className="scroll-mt-16 border-b border-border/60 bg-muted/40">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <div className="grid gap-12 md:grid-cols-5 md:gap-16">
           <div className="md:col-span-2">
