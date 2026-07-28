@@ -1,14 +1,7 @@
-import type { ComponentType } from "react";
-import { Mail, Waypoints } from "lucide-react";
+import { Waypoints } from "lucide-react";
 
-import { GithubIcon, LinkedinIcon } from "@/components/icons/brand-icons";
+import { icons } from "@/components/icons/registry";
 import { footer, siteConfig } from "@/lib/content";
-
-const socialIcons: Record<string, ComponentType<{ className?: string }>> = {
-  Github: GithubIcon,
-  Linkedin: LinkedinIcon,
-  Mail,
-};
 
 export function Footer() {
   return (
@@ -51,7 +44,7 @@ export function Footer() {
               </span>
               <div className="flex items-center gap-2">
                 {footer.social.map((item) => {
-                  const Icon = socialIcons[item.icon];
+                  const Icon = icons[item.icon];
                   return (
                     <a
                       key={item.label}

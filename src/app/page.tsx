@@ -1,13 +1,19 @@
 import { Hero } from "@/components/sections/hero";
+import { FeaturedWork } from "@/components/sections/featured-work";
+import { Services } from "@/components/sections/services";
+import { Technologies } from "@/components/sections/technologies";
+import { About } from "@/components/sections/about";
+import { CTA } from "@/components/sections/cta";
 
 export default function Home() {
   return (
     <main id="main" className="flex-1">
       <Hero />
-      {/*
-        Remaining sections land next in Phase 2:
-        Featured Work, Services, Technology, About, CTA.
-      */}
+      <FeaturedWork />
+      <Services />
+      <Technologies />
+      <About />
+      <CTA />
     </main>
   );
 }
