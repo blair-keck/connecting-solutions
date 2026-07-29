@@ -1,5 +1,4 @@
-import { Waypoints } from "lucide-react";
-
+import { LogoMark } from "@/components/icons/logo";
 import { icons } from "@/components/icons/registry";
 import { footer, siteConfig } from "@/lib/content";
 
@@ -10,10 +9,8 @@ export function Footer() {
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="max-w-xs">
             <div className="flex items-center gap-2.5">
-              <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                <Waypoints className="size-4" />
-              </span>
-              <span className="font-heading text-[15px] font-semibold tracking-tight">
+              <LogoMark className="size-7 text-foreground" />
+              <span className="font-sans text-[15px] font-semibold tracking-tight">
                 {siteConfig.name}
               </span>
             </div>

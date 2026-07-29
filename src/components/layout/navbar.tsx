@@ -1,5 +1,4 @@
-import { Waypoints } from "lucide-react";
-
+import { LogoMark } from "@/components/icons/logo";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { nav, siteConfig } from "@/lib/content";
@@ -17,10 +16,8 @@ export function Navbar() {
           className="group flex items-center gap-2.5 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
           aria-label={`${siteConfig.name} home`}
         >
-          <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <Waypoints className="size-4" />
-          </span>
-          <span className="font-heading text-[15px] font-semibold tracking-tight text-foreground">
+          <LogoMark className="size-7 text-foreground" />
+          <span className="font-sans text-[15px] font-semibold tracking-tight text-foreground">
             {siteConfig.name}
           </span>
         </a>
