@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48" fill="none">
+  <g transform="translate(-4 0)" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 13 A12.1 12.1 0 1 0 28 35" />
+    <path d="M27 14 A5 5 0 0 1 27 24 A5 5 0 0 0 27 34" />
+  </g>
+  <text x="40" y="32" font-family="'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="24" letter-spacing="-0.5" fill="#F8FAFC">Connecting <tspan fill="#94A3B8">Solutions</tspan></text>
+</svg>
