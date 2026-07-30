@@ -29,6 +29,23 @@ modified Next.js 16 and APIs may differ from training data.
 - Do at least two review passes on any new section: screenshot → note specific mismatches
   ("heading is 32px, should read closer to 28px"; "card gap 16px, should be 24px") → fix → re-screenshot.
 
+## Git & Deployment Workflow
+- **`main` is protected and auto-deploys to production** (`connecting-solutions.com`). Never commit
+  or push directly to `main` — the push is rejected, and it would ship live with no review.
+- **Every change goes through a branch + PR.** Branch off `main`
+  (`git checkout -b <type>/<short-name>`, e.g. `feat/…`, `fix/…`, `docs/…`), commit there, push the
+  branch, and open a PR. Keep branch names short (≤ ~30 chars) so the Vercel preview alias stays
+  under the 63-char DNS limit.
+- **CI runs on the PR** (`.github/workflows/ci.yml`: lint → production build → Playwright smoke +
+  axe a11y). It must be green before merge.
+- **Vercel builds a preview deploy** for the branch. Preview protection is off, so the URL is
+  publicly shareable: `https://connecting-solutions-git-<branch-slug>-<team>.vercel.app`. Review the
+  change there before merging — use the `vercel-url` skill (or ask for "the preview url") to derive
+  and verify it.
+- **Merging the PR into `main` is what deploys to production.** Do not merge on a red CI run.
+- `gh` isn't installed and the GitHub connector isn't authorized, so hand the user the compare URL
+  (`https://github.com/blair-keck/connecting-solutions/compare/<branch>?expand=1`) to open the PR.
+
 ## Reference Images
 - If a reference image is provided: match layout, spacing, typography, and color exactly.
   Swap in placeholder content only where real content isn't available. Do not "improve" or add to it.
@@ -68,6 +85,7 @@ modified Next.js 16 and APIs may differ from training data.
 - Work incrementally with small, clean commits.
 
 ## Hard Rules
+- Never commit or push directly to `main` — always branch + PR (`main` is protected and auto-deploys to production).
 - Do not add sections, features, or content not in the brief or a provided reference.
 - Do not "improve" a reference design — match it.
 - Do not stop after one screenshot pass.
