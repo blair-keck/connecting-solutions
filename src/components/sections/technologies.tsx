@@ -13,11 +13,11 @@ export function Technologies() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {technologies.items.map((tech) => (
             <div
               key={tech.name}
-              className="rounded-xl border border-border bg-background p-5 transition hover:border-foreground/20 hover:shadow-[0_1px_2px_rgba(0,0,0,0.04),0_10px_24px_-12px_rgba(0,0,0,0.1)]"
+              className="rounded-xl border border-border bg-background p-4 transition hover:border-foreground/20 hover:shadow-[0_1px_2px_rgba(0,0,0,0.04),0_10px_24px_-12px_rgba(0,0,0,0.1)]"
             >
               <div className="font-heading text-base font-semibold tracking-tight">
                 {tech.name}
