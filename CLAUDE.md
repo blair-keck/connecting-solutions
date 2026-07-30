@@ -43,12 +43,16 @@ modified Next.js 16 and APIs may differ from training data.
   Add components through the shadcn registry so primitives stay consistent.
 
 ## Brand Assets
-- Check for a `brand_assets/` folder before designing. If logos, color guides, or images exist there,
-  use them — do not invent brand colors or use placeholders where a real asset is available.
+- The brand mark is the **Confluence** CS monogram — an open C whose gap is resolved by a nested S.
+  It ships as `LogoMark` (`src/components/icons/logo.tsx`) with the path geometry in `src/lib/brand.ts`;
+  standalone files (marks, lockups, app icons, PNGs) live in `brand_assets/`. The wordmark is Geist.
+- Check `brand_assets/` before designing. Use the real assets there — do not invent brand colors or
+  use placeholders where a real asset is available.
 
 ## Anti-Generic Guardrails
-- **Colors:** Use the project's design tokens (the oklch neutrals in `globals.css` plus the
-  `--brand` accent). Never introduce default Tailwind palette values (indigo-500, blue-600, etc.).
+- **Colors:** Use the project's design tokens — the slate neutral ramp in `globals.css` plus the
+  `--brand` accent, **Deep Indigo `#4338CA`** (light) / `#818CF8` (dark). Don't introduce ad-hoc
+  colors outside these tokens.
 - **Typography:** Headings use `font-heading` (Bricolage Grotesque); body uses `font-sans` (Geist).
   Tight tracking on large headings; generous line-height on body. Never one font for both.
 - **Shadows:** Prefer subtle, layered, low-opacity shadows over flat `shadow-md`. Restraint over drama.
@@ -68,4 +72,4 @@ modified Next.js 16 and APIs may differ from training data.
 - Do not "improve" a reference design — match it.
 - Do not stop after one screenshot pass.
 - Do not use `transition-all`.
-- Do not use default Tailwind blue/indigo as the primary/accent color.
+- Use the `--brand` token (Deep Indigo `#4338CA`) for the accent; don't introduce other ad-hoc accent colors.
