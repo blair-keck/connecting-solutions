@@ -1,3 +1,5 @@
+import { confluenceMarkPaths } from "@/lib/brand";
+
 type LogoMarkProps = {
   className?: string;
 };
@@ -22,8 +24,9 @@ export function LogoMark({ className }: LogoMarkProps) {
         strokeLinecap="round"
         strokeLinejoin="round"
       >
-        <path d="M28 13 A12.1 12.1 0 1 0 28 35" />
-        <path d="M27 14 A5 5 0 0 1 27 24 A5 5 0 0 0 27 34" />
+        {confluenceMarkPaths.map((d) => (
+          <path key={d} d={d} />
+        ))}
       </g>
     </svg>
   );

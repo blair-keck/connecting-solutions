@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
 import { siteConfig } from "@/lib/content";
+import { confluenceMarkPaths } from "@/lib/brand";
 
 export const alt = `${siteConfig.name} — ${siteConfig.tagline}`;
 export const size = { width: 1200, height: 630 };
@@ -32,8 +33,9 @@ export default function OpengraphImage() {
             strokeLinecap="round"
             strokeLinejoin="round"
           >
-            <path d="M28 13 A12.1 12.1 0 1 0 28 35" />
-            <path d="M27 14 A5 5 0 0 1 27 24 A5 5 0 0 0 27 34" />
+            {confluenceMarkPaths.map((d) => (
+              <path key={d} d={d} />
+            ))}
           </svg>
           <div style={{ color: "#FAFAFA", fontSize: 34, fontWeight: 600 }}>
             {siteConfig.name}
