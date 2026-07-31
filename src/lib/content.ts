@@ -65,6 +65,18 @@ export const siteConfig = {
   },
 } as const;
 
+/**
+ * Single source of truth for the "Schedule a Consultation" action — every CTA
+ * reads from this, so swapping in a real booking link (e.g. Cal.com/Calendly)
+ * later updates them all at once. For now it's a pre-filled mailto, so the
+ * visitor lands on a started email instead of a blank one.
+ */
+export const scheduleUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
+  "Consultation inquiry — Connecting Solutions",
+)}&body=${encodeURIComponent(
+  "Hi Blair,\n\nI'd like to talk about a project:\n\n• Company / site:\n• What we're trying to do:\n• Rough timeline:\n\nThanks!",
+)}`;
+
 export const nav = {
   links: [
     { label: "Work", href: "#work" },
@@ -72,7 +84,7 @@ export const nav = {
     { label: "Technology", href: "#technology" },
     { label: "About", href: "#about" },
   ] satisfies NavLink[],
-  cta: { label: "Schedule a Consultation", href: `mailto:${siteConfig.email}` },
+  cta: { label: "Schedule a Consultation", href: scheduleUrl },
 } as const;
 
 export const hero = {
@@ -82,7 +94,7 @@ export const hero = {
     "Connecting Solutions helps businesses modernize aging websites, migrate legacy platforms, and build developer workflows that ship faster — pairing senior engineering judgment with AI-accelerated delivery.",
   primaryCta: {
     label: "Schedule a Consultation",
-    href: `mailto:${siteConfig.email}`,
+    href: scheduleUrl,
   } satisfies CallToAction,
   secondaryCta: { label: "View My Work", href: "#work" } satisfies CallToAction,
 } as const;
@@ -192,7 +204,7 @@ export const cta = {
     "Whether it's a legacy migration, a performance problem, or a workflow that's slowing your team down — let's talk about where Connecting Solutions can help.",
   primary: {
     label: "Schedule a Consultation",
-    href: `mailto:${siteConfig.email}`,
+    href: scheduleUrl,
   } satisfies CallToAction,
 } as const;
 
