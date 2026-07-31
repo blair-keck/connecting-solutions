@@ -15,11 +15,12 @@ export function MobileNav() {
       <Button
         variant="ghost"
         size="icon"
+        className="-mr-2 size-11"
         aria-label={open ? "Close menu" : "Open menu"}
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
       >
-        {open ? <X /> : <Menu />}
+        {open ? <X className="size-5" /> : <Menu className="size-5" />}
       </Button>
 
       {open ? (
